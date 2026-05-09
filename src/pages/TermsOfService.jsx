@@ -237,7 +237,7 @@ export default function TermsOfService() {
           <h2>Article 25 — Nous contacter</h2>
           <p>Pour toute question relative aux présentes CGV :</p>
           <ul>
-            <li><strong>E-mail :</strong> <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a></li>
+            <li><strong>E-mail :</strong> <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a></li>
             <li><strong>Téléphone :</strong> 07 81 70 96 54</li>
             <li><strong>Adresse :</strong> 17 Bis Rue Boileau, 45210, France</li>
           </ul>

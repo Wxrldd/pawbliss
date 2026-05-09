@@ -171,7 +171,7 @@ export default function PrivacyPolicy() {
           <h2>Nous contacter</h2>
           <p>Pour toute question ou pour exercer vos droits :</p>
           <ul>
-            <li><strong>E-mail :</strong> <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a></li>
+            <li><strong>E-mail :</strong> <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a></li>
             <li><strong>Adresse :</strong> 17 Bis Rue Boileau, 45210, France</li>
             <li><strong>Téléphone :</strong> 07 81 70 9§ 54</li>
 

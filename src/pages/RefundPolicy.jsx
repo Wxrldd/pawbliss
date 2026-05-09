@@ -35,7 +35,7 @@ export default function RefundPolicy() {
           </ul>
           <p>
             Pour initier un retour, contactez-nous à{' '}
-            <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a> avant de renvoyer l'article.
+            <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a> avant de renvoyer l'article.
             Les retours envoyés sans demande préalable ne seront pas acceptés. Si votre retour est
             validé, nous vous transmettrons une étiquette d'expédition et les instructions d'envoi.
             L'adresse de retour est : <strong>17 Bis Rue Boileau, 45210, France</strong>.
@@ -47,7 +47,7 @@ export default function RefundPolicy() {
           <p>
             Inspectez votre commande dès réception. Si votre article est défectueux, endommagé ou
             incorrect, contactez-nous immédiatement à{' '}
-            <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a> avec une photo du problème.
+            <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a> avec une photo du problème.
             Nous évaluerons la situation et vous proposerons une solution adaptée (remplacement ou
             remboursement complet) sans frais supplémentaires de votre part.
           </p>
@@ -99,7 +99,7 @@ export default function RefundPolicy() {
           </p>
           <p>
             Si vous n'avez pas reçu votre remboursement après 15 jours ouvrables, contactez-nous à{' '}
-            <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a>.
+            <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a>.
           </p>
         </section>
 
@@ -107,7 +107,7 @@ export default function RefundPolicy() {
           <h2>Nous contacter</h2>
           <p>Pour toute question relative aux retours et remboursements :</p>
           <ul>
-            <li><strong>E-mail :</strong> <a href="mailto:tibo.hrn@gmail.com">tibo.hrn@gmail.com</a></li>
+            <li><strong>E-mail :</strong> <a href="mailto:contact@pawbliss.fr">contact@pawbliss.fr</a></li>
             <li><strong>Téléphone :</strong> 07 81 70 96 54</li>
             <li><strong>Adresse :</strong> 17 Bis Rue Boileau, 45210, France</li>
           </ul>
