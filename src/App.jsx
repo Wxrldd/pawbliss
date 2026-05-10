@@ -199,7 +199,7 @@ export default function App() {
       </section>
 
       <footer className="footer">
-        <p>© 2026 PawBliss — Fait avec ❤️ pour les chiens</p>
+        <p>© 2026 PawBliss</p>
         <div className="footer-links">
           <Link to="/policies/privacy-policy">Confidentialité</Link>
           <Link to="/policies/terms-of-service">CGV</Link>

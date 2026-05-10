@@ -185,7 +185,7 @@ export default function PrivacyPolicy() {
       </main>
 
       <footer className="policy-footer">
-        <p>© 2026 PawBliss — Fait avec ❤️ pour les chiens</p>
+        <p>© 2026 PawBliss</p>
         <div className="policy-footer-links">
           <Link to="/">Accueil</Link>
           <Link to="/policies/privacy-policy">Confidentialité</Link>
